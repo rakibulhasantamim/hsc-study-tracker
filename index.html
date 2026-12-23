@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HSC Science Study Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>HSC Science Study Tracker</h1>
+      <p>Track daily chapters, practice problems &amp; revisions</p>
+    </header>
+
+    <section class="stats">
+      <div class="stat-card">
+        <span id="total-count">0</span>
+        <small>Total Tasks</small>
+      </div>
+      <div class="stat-card done">
+        <span id="done-count">0</span>
+        <small>Completed</small>
+      </div>
+      <div class="stat-card pending">
+        <span id="pending-count">0</span>
+        <small>Remaining</small>
+      </div>
+    </section>
+
+    <form id="task-form">
+      <select id="subject">
+        <option value="Physics">Physics</option>
+        <option value="Chemistry">Chemistry</option>
+        <option value="Higher Math">Higher Math</option>
+        <option value="Biology">Biology</option>
+        <option value="ICT">ICT</option>
+      </select>
+      <input id="task-input" type="text" placeholder="e.g. Solve Vector chapter problems" required />
+      <button type="submit">Add Task</button>
+    </form>
+
+    <ul id="task-list"></ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
